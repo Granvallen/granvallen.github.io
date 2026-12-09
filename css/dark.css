@@ -1,31 +1,3 @@
-#theme-toggle {
-  position: fixed;
-  right: max(16px, env(safe-area-inset-right));
-  bottom: max(16px, env(safe-area-inset-bottom));
-  z-index: 20;
-  display: grid;
-  place-items: center;
-  box-sizing: border-box;
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  border: 1px solid rgba(0, 0, 0, 0.12);
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.94);
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.14);
-  color: #555;
-  cursor: pointer;
-  -webkit-tap-highlight-color: transparent;
-}
-#theme-toggle:hover {
-  background: #fff;
-  color: #222;
-}
-#theme-toggle:focus-visible {
-  outline: 2px solid #01579f;
-  outline-offset: 3px;
-}
-#theme-toggle[hidden],
 #theme-toggle .theme-sun {
   display: none;
 }
@@ -33,20 +5,6 @@
   font: 22px/1 Arial, sans-serif;
 }
 
-@media screen and (min-width: 48em) {
-  #theme-toggle {
-    right: 40px;
-    bottom: 40px;
-  }
-  #rocket ~ #theme-toggle {
-    bottom: 94px;
-  }
-}
-@media print {
-  #theme-toggle {
-    display: none;
-  }
-}
 @media screen {
   :root[data-theme=dark] {
     color-scheme: dark;
@@ -221,7 +179,6 @@
   :root[data-theme=dark] .btn-copy:hover {
     color: var(--night-heading);
   }
-  :root[data-theme=dark] .toc-article,
   :root[data-theme=dark] .post-nav,
   :root[data-theme=dark] .page-navigator,
   :root[data-theme=dark] .page-navigator :is(a, span),
@@ -332,20 +289,39 @@
     background-color: var(--night-surface);
     border-left-color: var(--night-control-border);
   }
-  :root[data-theme=dark] #theme-toggle,
+  :root[data-theme=dark] .floating-button,
   :root[data-theme=dark] #rocket {
     color: var(--night-text);
     background-color: var(--night-surface);
     border-color: var(--night-control-border);
   }
-  :root[data-theme=dark] #theme-toggle:hover,
+  :root[data-theme=dark] .floating-button:hover,
   :root[data-theme=dark] #rocket:hover {
     color: var(--night-heading);
     background-color: var(--night-raised);
   }
-  :root[data-theme=dark] #theme-toggle:focus-visible,
+  :root[data-theme=dark] .floating-button:focus-visible,
   :root[data-theme=dark] #rocket:focus-visible {
     outline-color: var(--night-accent);
+  }
+  :root[data-theme=dark] #post-toc[open] #toc-toggle {
+    color: var(--night-heading);
+    background-color: var(--night-raised);
+  }
+  :root[data-theme=dark] .toc-article {
+    color: var(--night-heading);
+    background: var(--night-surface);
+    border-color: var(--night-border);
+  }
+  :root[data-theme=dark] .toc-article #toc-title {
+    border-color: var(--night-border);
+  }
+  :root[data-theme=dark] .toc-article .toc-link:hover {
+    background: var(--night-raised);
+  }
+  :root[data-theme=dark] .toc-article .toc-link[aria-current=location] {
+    background: var(--night-raised);
+    color: var(--night-accent);
   }
   :root[data-theme=dark] #theme-toggle .theme-moon {
     display: none;
@@ -528,7 +504,6 @@
   :root:not([data-theme]) .btn-copy:hover {
     color: var(--night-heading);
   }
-  :root:not([data-theme]) .toc-article,
   :root:not([data-theme]) .post-nav,
   :root:not([data-theme]) .page-navigator,
   :root:not([data-theme]) .page-navigator :is(a, span),
@@ -639,20 +614,39 @@
     background-color: var(--night-surface);
     border-left-color: var(--night-control-border);
   }
-  :root:not([data-theme]) #theme-toggle,
+  :root:not([data-theme]) .floating-button,
   :root:not([data-theme]) #rocket {
     color: var(--night-text);
     background-color: var(--night-surface);
     border-color: var(--night-control-border);
   }
-  :root:not([data-theme]) #theme-toggle:hover,
+  :root:not([data-theme]) .floating-button:hover,
   :root:not([data-theme]) #rocket:hover {
     color: var(--night-heading);
     background-color: var(--night-raised);
   }
-  :root:not([data-theme]) #theme-toggle:focus-visible,
+  :root:not([data-theme]) .floating-button:focus-visible,
   :root:not([data-theme]) #rocket:focus-visible {
     outline-color: var(--night-accent);
+  }
+  :root:not([data-theme]) #post-toc[open] #toc-toggle {
+    color: var(--night-heading);
+    background-color: var(--night-raised);
+  }
+  :root:not([data-theme]) .toc-article {
+    color: var(--night-heading);
+    background: var(--night-surface);
+    border-color: var(--night-border);
+  }
+  :root:not([data-theme]) .toc-article #toc-title {
+    border-color: var(--night-border);
+  }
+  :root:not([data-theme]) .toc-article .toc-link:hover {
+    background: var(--night-raised);
+  }
+  :root:not([data-theme]) .toc-article .toc-link[aria-current=location] {
+    background: var(--night-raised);
+    color: var(--night-accent);
   }
   :root:not([data-theme]) #theme-toggle .theme-moon {
     display: none;
