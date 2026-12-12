@@ -17,6 +17,8 @@
     --night-heading: #ece8e0;
     --night-muted: #bdb6ac;
     --night-accent: #e6b889;
+    --selection-background: #d8a8ba;
+    --selection-text: #30232a;
     --syntax-comment: #a8a097;
     --syntax-string: #b5ce9b;
     --syntax-keyword: #e5aacc;
@@ -342,6 +344,8 @@
     --night-heading: #ece8e0;
     --night-muted: #bdb6ac;
     --night-accent: #e6b889;
+    --selection-background: #d8a8ba;
+    --selection-text: #30232a;
     --syntax-comment: #a8a097;
     --syntax-string: #b5ce9b;
     --syntax-keyword: #e5aacc;
