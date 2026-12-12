@@ -33,6 +33,13 @@ textarea,
   color: var(--selection-text);
 }
 
+@media (any-hover: hover) {
+  a[href]:hover {
+    /* Override the link colors set by individual theme components. */
+    background-color: var(--selection-background) !important;
+    color: var(--selection-text) !important;
+  }
+}
 body {
   background-color: #FFF;
   color: #444;
