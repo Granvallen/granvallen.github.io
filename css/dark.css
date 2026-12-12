@@ -19,6 +19,7 @@
     --night-accent: #e6b889;
     --selection-background: #d8a8ba;
     --selection-text: #30232a;
+    --link-hover-color: var(--selection-background);
     --syntax-comment: #a8a097;
     --syntax-string: #b5ce9b;
     --syntax-keyword: #e5aacc;
@@ -346,6 +347,7 @@
     --night-accent: #e6b889;
     --selection-background: #d8a8ba;
     --selection-text: #30232a;
+    --link-hover-color: var(--selection-background);
     --syntax-comment: #a8a097;
     --syntax-string: #b5ce9b;
     --syntax-keyword: #e5aacc;

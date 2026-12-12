@@ -26,6 +26,7 @@ textarea,
 :root {
   --selection-background: #f5d6e3;
   --selection-text: #382b34;
+  --link-hover-color: #a63d67;
 }
 
 ::selection {
@@ -36,8 +37,7 @@ textarea,
 @media (any-hover: hover) {
   a[href]:hover {
     /* Override the link colors set by individual theme components. */
-    background-color: var(--selection-background) !important;
-    color: var(--selection-text) !important;
+    color: var(--link-hover-color) !important;
   }
 }
 body {
